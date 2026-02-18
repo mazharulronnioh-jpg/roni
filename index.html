@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মাজহারুল রনি | ই-কমার্স গ্রোথ এক্সপার্ট</title>
+
+	<link rel="icon" type="image/jpg" href="1765373558.jpg">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap');
+        
+        :root { --primary: #0072BC; --accent: #F58220; }
+        body { 
+            font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif; 
+            background-color: #f8fafc; 
+            overflow-x: hidden; 
+        }
+
+        .text-gradient { background: linear-gradient(90deg, var(--primary), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        .profile-container::before {
+            content: ''; position: absolute; top: -20px; right: -20px; bottom: -20px; left: -20px;
+            background: linear-gradient(45deg, var(--primary), var(--accent));
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; z-index: -1;
+            filter: blur(40px); opacity: 0.3; animation: morph 8s ease-in-out infinite;
+        }
+
+        @keyframes morph {
+            0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { border-radius: 50% 50% 33% 67% / 55% 27% 73% 45%; }
+        }
+
+        .glass-card { 
+            background: rgba(255, 255, 255, 0.7); 
+            backdrop-filter: blur(12px); 
+            border: 1px solid rgba(255, 255, 255, 0.4); 
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); 
+        }
+        .glass-card:hover { transform: translateY(-15px); background: white; box-shadow: 0 25px 50px -12px rgba(0, 114, 188, 0.15); }
+
+        .modal { display: none; position: fixed; z-index: 999; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); backdrop-filter: blur(10px); }
+        .modal.active { display: flex; align-items: center; justify-content: center; }
+        
+        .hidden-project { display: none; }
+    </style>
+</head>
+<body class="selection:bg-orange-200">
+
+    <nav class="fixed w-full z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center bg-white/70 backdrop-blur-xl px-8 py-4 rounded-3xl border border-white/40 shadow-xl shadow-slate-200/50">
+            <div class="flex items-center space-x-3">
+                <img src="1765373558.jpg" alt="Logo" class="h-10 w-10 rounded-full object-cover ring-2 ring-orange-400">
+                <span class="text-xl font-extrabold tracking-tighter uppercase">রনি<span class="text-orange-500">.</span></span>
+            </div>
+            <div class="hidden md:flex items-center space-x-10 font-semibold text-slate-700">
+                <a href="#home" class="hover:text-blue-600 transition">হোম</a>
+                <a href="#projects" class="hover:text-blue-600 transition">প্রজেক্টসমূহ</a>
+                <a href="#contact" class="bg-slate-900 text-white px-7 py-3 rounded-2xl hover:bg-[#F58220] transition-all">যোগাযোগ করুন</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center pt-28 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="reveal-left">
+                <h1 class="text-5xl md:text-7xl font-black leading-tight text-slate-900 mb-8">
+                    আপনার ব্যবসার <br><span class="text-gradient">লাভ বৃদ্ধি করুন।</span>
+                </h1>
+                <p class="text-xl text-slate-500 max-w-lg mb-12">
+                    আমি মাজহারুল রনি, ই-কমার্স গ্রোথ এক্সপার্ট। আমি ডাটা-চালিত কৌশলের মাধ্যমে ব্র্যান্ডগুলোকে অ্যামাজন, ওয়ালমার্ট এবং ইবে-তে সফল হতে সাহায্য করি।
+                </p>
+                <div class="flex flex-wrap gap-6 items-center">
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="px-10 py-5 bg-[#0f172a] text-white font-bold rounded-2xl shadow-2xl hover:bg-[#F58220] transition-all">এখনই শুরু করুন</button>
+                    <div class="flex space-x-6">
+                        <a href="https://www.facebook.com/mazharul.ronni" target="_blank" class="text-slate-400 hover:text-blue-600 text-3xl transition-transform hover:-translate-y-2"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.linkedin.com/in/mazharul-roni/" target="_blank" class="text-slate-400 hover:text-blue-700 text-3xl transition-transform hover:-translate-y-2"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:mazharulronni.oh@gmail.com" class="text-slate-400 hover:text-orange-500 text-3xl transition-transform hover:-translate-y-2"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="mt-16 flex items-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                    <span class="text-sm font-bold text-slate-400 uppercase tracking-widest">যাদের সাথে কাজ করেছি:</span>
+                    <i class="fab fa-amazon text-3xl"></i>
+                    <i class="fab fa-google text-2xl"></i>
+                    <i class="fab fa-shopify text-3xl"></i>
+                </div>
+            </div>
+            <div class="reveal-right flex justify-center">
+                <div class="profile-container relative">
+                    <div class="w-80 h-80 md:w-[450px] md:h-[450px] overflow-hidden rounded-[2rem] border-8 border-white shadow-2xl">
+                        <img src="h.jpg" alt="মাজহারুল রনি" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-20 text-center reveal-bottom">
+                <h2 class="text-5xl font-black text-slate-900 mb-4 uppercase italic">কাজের <span class="text-gradient">পোর্টফোলিও</span></h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">বিশ্বজুড়ে আমার ক্লায়েন্টদের জন্য তৈরি করা কিছু সফল প্রজেক্টের একঝলক।</p>
+            </div>
+
+            <div id="projectGrid" class="grid md:grid-cols-3 gap-10"></div>
+
+            <div class="mt-16 text-center">
+                <button id="seeMoreBtn" onclick="toggleProjects()" class="px-12 py-4 border-2 border-slate-900 text-slate-900 font-bold rounded-2xl hover:bg-slate-900 hover:text-white transition-all shadow-lg">
+                    আরো প্রজেক্ট দেখুন <i class="fas fa-chevron-down ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <div id="projectModal" class="modal px-6">
+        <div class="bg-white max-w-4xl w-full max-h-[90vh] rounded-[3rem] overflow-y-auto p-8 md:p-12 relative shadow-2xl">
+            <button onclick="closeProject()" class="absolute top-8 right-8 text-4xl text-slate-300 hover:text-red-500">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <section id="contact" class="py-32 px-6">
+        <div class="max-w-6xl mx-auto bg-slate-900 rounded-[4rem] flex flex-col md:flex-row border border-slate-800 shadow-2xl overflow-hidden reveal-bottom">
+            <div class="md:w-1/2 p-16 text-white">
+                <h2 class="text-5xl font-bold mb-8 italic">চলুন <span class="text-orange-500">শুরু করি</span></h2>
+                <p class="text-slate-400 mb-12">আমি বর্তমানে নতুন প্রজেক্টের জন্য কাজ করছি। আপনার ব্র্যান্ডের ভবিষ্যৎ নিয়ে আলোচনা করা যাক।</p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-4 p-6 bg-slate-800/50 rounded-3xl border border-slate-700">
+                        <i class="fas fa-envelope text-orange-500 text-2xl"></i>
+                        <span class="font-semibold text-sm md:text-base">mazharulronni.oh@gmail.com</span>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/mazharul.ronni" target="_blank" class="p-4 bg-slate-800 rounded-2xl text-white hover:bg-blue-600 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.linkedin.com/in/mazharul-roni/" target="_blank" class="p-4 bg-slate-800 rounded-2xl text-white hover:bg-blue-700 transition"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 p-16 bg-white">
+                <form action="https://formspree.io/f/mykdpjpo" method="POST" class="space-y-6">
+                    <div>
+                        <input name="name" type="text" placeholder="আপনার নাম" class="w-full p-4 border-b-2 border-slate-100 outline-none focus:border-blue-500 transition-all" required>
+                    </div>
+                    <div>
+                        <input name="email" type="email" placeholder="আপনার ইমেইল" class="w-full p-4 border-b-2 border-slate-100 outline-none focus:border-blue-500 transition-all" required>
+                    </div>
+                    <div>
+                        <textarea name="message" rows="4" placeholder="আপনার প্রজেক্ট সম্পর্কে কিছু বলুন..." class="w-full p-4 border-b-2 border-slate-100 outline-none focus:border-blue-500 transition-all" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-slate-900 text-white font-bold py-5 rounded-2xl hover:bg-[#F58220] transition-all">মেসেজ পাঠান</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 text-center bg-white border-t border-slate-100">
+        <img src="1765373558.jpg" alt="Logo" class="h-16 w-16 rounded-full mx-auto mb-8 shadow-lg">
+        
+        <div class="flex justify-center space-x-10 mb-10">
+            <a href="https://www.facebook.com/mazharul.ronni" target="_blank" class="text-3xl text-slate-400 hover:text-blue-600 transition-all"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/mazharul-roni/" target="_blank" class="text-3xl text-slate-400 hover:text-blue-700 transition-all"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:mazharulronni.oh@gmail.com" class="text-3xl text-slate-400 hover:text-orange-500 transition-all"><i class="fas fa-envelope"></i></a>
+        </div>
+        
+        <p class="text-slate-500 text-sm font-semibold tracking-wide uppercase">
+            © ২০২৬ মাজহারুল রনি • Powered by Ontek Horizon
+        </p>
+    </footer>
+
+    <script>
+        const allProjects = [
+            { id: 'amazon', title: 'অ্যামাজন FBA PPC স্কেল', category: 'অ্যামাজন', img: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800', desc: 'একটি সাপ্লিমেন্ট ব্র্যান্ডকে মাসিক $১০ হাজার থেকে $৫০ হাজারে উন্নীত করেছি।', results: ['৩১২% রেভিনিউ বৃদ্ধি', '১৮% ACOS অর্জন', 'ক্যাটেগরি র‍্যাংকিং শীর্ষে'], review: "রনির PPC কৌশল অতুলনীয়!", client: "NaturePure Inc." },
+            { id: 'walmart', title: 'ওয়ালমার্ট মার্কেটপ্লেস প্রো', category: 'ওয়ালমার্ট', img: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800', desc: '৯২% উইন রেট সহ ওয়ালমার্ট বাই বক্স আধিপত্য।', results: ['৯২% বাই বক্স জয়', 'WFS সেটআপ সফল', '২.৫ গুণ অর্গানিক ট্রাফিক'], review: "ওয়ালমার্ট অ্যালগরিদমে দক্ষ।", client: "TechNexus" },
+            { id: 'web', title: 'লাক্সারি শপিফাই স্টোর', category: 'ডেভেলপমেন্ট', img: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800', desc: 'দ্রুতগতির কাস্টম শপিফাই ডেভেলপমেন্ট।', results: ['৩.৮% কনভার্সন রেট', '৬৫% দ্রুত লোডিং', 'মোবাইল ফ্রেন্ডলি ডিজাইন'], review: "সেরা কনভার্সন অপ্টিমাইজেশন।", client: "Modish Fashion" },
+            { id: 'brand', title: 'হোম ডেকোর ব্র্যান্ড লঞ্চ', category: 'ব্র্যান্ড বিল্ডিং', img: 'https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&w=800', desc: 'নতুন ডেকোর ব্র্যান্ডের জন্য শুরু থেকে শেষ পর্যন্ত কাজ।', results: ['$২০ হাজার প্রফিট ৩ মাসে', 'কাস্টম ব্র্যান্ড ডিজাইন', 'ইনফ্লুয়েন্সার স্ট্র্যাটেজি'], review: "প্রথম দিন থেকেই প্রফেশনাল।", client: "HomeAura" },
+            { id: 'ebay', title: 'ইবে SEO পাওয়ার-আপ', category: 'ইবে', img: 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800', desc: 'একটি পুরনো ইবে স্টোরের সেলস পুনরুদ্ধার।', results: ['৮০০% সেলস বৃদ্ধি', 'টপ-রেটেড সেলার স্ট্যাটাস', 'SEO অপ্টিমাইজড লিস্টিং'], review: "আমাদের স্টোর দ্রুত ফিরে এসেছে!", client: "RetroGaming" },
+            { id: 'google', title: 'গুগল অ্যাডস ROAS সমাধান', category: 'অ্যাডভারটাইজিং', img: 'https://upgrowth.in/wp-content/uploads/2023/09/web-blog-ROAS.png?auto=format&fit=crop&w=800', desc: 'উচ্চ বাজেটের গুগল শপিং অ্যাডস ম্যানেজমেন্ট।', results: ['৫.২ গুণ ROAS', '৩০% কম CPC', 'স্কেলিং এক্সপার্ট'], review: "অত্যন্ত ডাটা-চালিত পদ্ধতি।", client: "GlowSkin" },
+            { id: 'fba', title: 'ইনভেন্টরি ম্যানেজমেন্ট', category: 'লজিস্টিকস', img: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800', desc: 'FBA ইনভেন্টরি অপ্টিমাইজেশন।', results: ['স্টোরেজ ফি সাশ্রয়', 'স্টক আউট সমস্যা দূর', 'দক্ষ লিড টাইম'], review: "হাজার হাজার ডলার সাশ্রয় করেছেন।", client: "GadgetBox" },
+            { id: 'asell', title: 'প্রোডাক্ট লিস্টিং ভিডিও', category: 'কন্টেন্ট', img: 'https://cdn.prod.website-files.com/5f0f65bd35a2f99b9a3bd38e/66c319b01c8f10ac98ae01dc_665d9e10491e5c5604cbb887_What%2520Do%2520You%2520Need%2520to%2520List%2520a%2520Product%2520on%2520Amazon_.webp?auto=format&fit=crop&w=800', desc: 'ইলেকট্রনিক্স পণ্যের জন্য ভিডিও লিস্টিং।', results: ['৪০% CTR বৃদ্ধি', 'মোবাইল ভিউ উন্নত', 'রিটার্ন রেট হ্রাস'], review: "ভিডিওটি আমাদের ক্লিক ট্রিপল করেছে!", client: "VoltTech" },
+            { id: 'dropship', title: 'হাই টিকেট ড্রপশিপিং', category: 'শপিফাই', img: 'https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800', desc: 'গুগল এবং ফেসবুক অ্যাডের মাধ্যমে হাই-টিকেট সেল।', results: ['$১ হাজার এভারেজ অর্ডার', 'প্রিমিয়াম সাপ্লায়ার সোর্সিং', '২৪/৭ অটোমেশন'], review: "নির্ভরযোগ্য এবং গ্রোথ ফোকাসড।", client: "LuxFurn" }
+        ];
+
+        let showingAll = false;
+
+        function renderProjects() {
+            const grid = document.getElementById('projectGrid');
+            grid.innerHTML = '';
+            allProjects.forEach((proj, index) => {
+                const isHidden = index > 2 && !showingAll;
+                grid.innerHTML += `
+                    <div onclick="openProject('${proj.id}')" class="glass-card p-4 rounded-[2.5rem] cursor-pointer reveal-bottom ${isHidden ? 'hidden' : 'block'}">
+                        <div class="relative overflow-hidden rounded-[1.8rem] mb-6">
+                            <img src="${proj.img}" class="w-full h-56 object-cover transform hover:scale-110 transition duration-500">
+                            <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-4 py-1 rounded-full text-xs font-bold text-slate-900 shadow-sm">${proj.category}</div>
+                        </div>
+                        <div class="px-4 pb-6">
+                            <h3 class="text-2xl font-bold mb-2">${proj.title}</h3>
+                            <p class="text-slate-500 text-sm line-clamp-2">${proj.desc}</p>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function toggleProjects() {
+            showingAll = !showingAll;
+            renderProjects();
+            const btn = document.getElementById('seeMoreBtn');
+            btn.innerHTML = showingAll ? 'কম দেখুন <i class="fas fa-chevron-up ml-2"></i>' : 'আরো প্রজেক্ট দেখুন <i class="fas fa-chevron-down ml-2"></i>';
+        }
+
+        function openProject(id) {
+            const data = allProjects.find(p => p.id === id);
+            const content = `
+                <img src="${data.img}" class="w-full h-80 object-cover rounded-[2.5rem] mb-8 shadow-xl">
+                <h2 class="text-4xl font-black text-slate-900 mb-6">${data.title}</h2>
+                <div class="grid md:grid-cols-2 gap-8 mb-10">
+                    <div class="bg-blue-50 p-8 rounded-3xl">
+                        <h4 class="font-bold text-blue-900 mb-4 text-xl">প্রধান ফলাফল</h4>
+                        <ul class="space-y-3 font-semibold text-blue-800">
+                            ${data.results.map(r => `<li><i class="fas fa-check-circle mr-2 text-blue-500"></i>${r}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 p-8 rounded-3xl italic">"${data.review}" — ${data.client}</div>
+                </div>
+            `;
+            document.getElementById('modalContent').innerHTML = content;
+            document.getElementById('projectModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProject() {
+            document.getElementById('projectModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        renderProjects();
+        ScrollReveal().reveal('.reveal-left', { origin: 'left', distance: '80px', duration: 1000 });
+        ScrollReveal().reveal('.reveal-right', { origin: 'right', distance: '80px', duration: 1000 });
+        ScrollReveal().reveal('.reveal-bottom', { origin: 'bottom', distance: '80px', duration: 1000, interval: 200 });
+        window.onclick = e => { if(e.target == document.getElementById('projectModal')) closeProject(); }
+    </script>
+</body>
+</html>
